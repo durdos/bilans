@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilan Tempo</title>
+<meta name="claude:search" content="Le bilan du dimanche de Tempo en infographie : la semaine de musculation passée et la suivante, sur une longue page à faire défiler. Trajectoire du poids vers la photo 2, séances faites, force, séries par muscle, ressenti, corps, midis, nuits, levier n°1, décisions et défi. Style Tempo : noir et blanc, chiffres fins, mots forts en gras, logo chromé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE  : le coach de Tempo, sec et chiffré, une semaine racontée de haut en bas
+   IDEA   : le carnet d'entraînement de Tempo, une fiche par semaine, comme l'app
+   PICTURE: le logo chromé de Tempo au fond du titre, la courbe du poids vers la photo 2
+   COLOUR+TYPE : noir, blanc, chrome ; vert et rouge seulement pour le sens ; Geist, les mots forts en gras, les chiffres en fin
+   LAYOUT : une colonne qui se lit au téléphone, deux colonnes au-dessus de 860 px */
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f3,#09090b);--card:light-dark(#fff,#141417);--ink:light-dark(#0c0c0e,#f4f4f5);--ink2:light-dark(#3c3c43,#c9c9cf);--mut:light-dark(#76767e,#8b8b93);--line:light-dark(#0c0c0e14,#ffffff14);--track:light-dark(#0c0c0e0f,#ffffff12);--good:light-dark(#178a5c,#3ecf8e);--bad:light-dark(#cf3b3b,#ff6b6b);--warn:light-dark(#b7791f,#f2c46b);--gold:#e9b54a;--sh:light-dark(0 1px 2px #0000000a,0 0 0 1px #ffffff0d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 40px max(14px,env(safe-area-inset-left));display:grid;gap:14px}
+.card{background:var(--card);border-radius:24px;padding:clamp(20px,4vw,30px);box-shadow:var(--sh)}
+h2{margin:0 0 4px;font-size:clamp(26px,5vw,32px);line-height:1.08;font-weight:250;letter-spacing:-.04em;text-wrap:balance}h2 b{font-weight:700;letter-spacing:-.045em}
+.sub{margin:0 0 18px;color:var(--mut);font-size:14px}.num{font-variant-numeric:tabular-nums;font-weight:200;letter-spacing:-.04em}
+.grid2{display:grid;gap:14px}@media(min-width:860px){.grid2{grid-template-columns:1fr 1fr}}
+.up{color:var(--good)}.dn{color:var(--bad)}.mu{color:var(--mut)}[hidden]{display:none!important}
+.cn{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}.cn p{margin:0 0 10px;font-size:16.5px;line-height:1.6;color:var(--ink2);max-width:66ch}.cn p b{color:var(--ink);font-weight:600}
+.base{display:flex;gap:8px;align-items:flex-start;margin:12px 0 0!important;font-size:13.5px!important;line-height:1.45!important;color:var(--mut)!important}.base svg{width:15px;height:15px;flex:none;margin-top:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap" id="app">
+
+<style>
+.hero{position:relative;overflow:hidden;background:#0b0b0d;color:#f4f4f5;border-radius:28px;padding:clamp(22px,5vw,40px);min-height:clamp(380px,62vw,460px);display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.hero{min-height:clamp(520px,96vw,580px);box-shadow:inset 0 0 0 1px light-dark(#0000,#ffffff14)}
+.lev,.defi{box-shadow:inset 0 0 0 1px light-dark(#0000,#ffffff1a)}
+.hero .mk{position:absolute;right:-46%;top:2%;width:min(120vw,620px);aspect-ratio:1;z-index:-1;filter:drop-shadow(0 30px 60px #000)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b0b0d 0%,#0b0b0dcc 12%,#0b0b0d00 24%),linear-gradient(0deg,#0b0b0d 0%,#0b0b0d 36%,#0b0b0d99 46%,#0b0b0d00 58%)}
+@media(min-width:760px){.hero .mk{right:-7%;top:-16%;width:600px}.hero::after{background:linear-gradient(90deg,#0b0b0d 0%,#0b0b0d 34%,#0b0b0d99 48%,#0b0b0d00 64%)}}
+.top{display:flex;align-items:center;gap:10px;font-size:14px;color:#c9c9cf}.top svg{width:22px;height:22px}.top b{color:#fff;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:99px;background:#0b0b0dbf;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px #ffffff26;font-size:13px;white-space:nowrap}.chip i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.v-ok{color:#3ecf8e}.v-late{color:#ff8a6b}.v-fast{color:#f2c46b}.v-na{color:#a1a1aa}
+.wk{margin:26px 0 0;font-size:15px;color:#c9c9cf}.wk .big{display:block;font-size:clamp(84px,22vw,150px);line-height:.86;font-weight:200;letter-spacing:-.07em;background:linear-gradient(180deg,#fff 0%,#e4e7ec 24%,#8f949c 50%,#f3f5f8 64%,#9ca2aa 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wk .big small{font-size:.32em;letter-spacing:-.03em}
+.ph{margin:18px 0 0;font-size:clamp(19px,3.6vw,23px);line-height:1.3;max-width:30ch;font-weight:300;letter-spacing:-.02em}.ph b{font-weight:700}
+.ex{margin-top:14px;font-size:12px;color:#8b8b93}
+</style>
+<section class="hero" id="hero" aria-label="La semaine">
+  <svg class="mk" viewBox="8 8 84 84" aria-hidden="true"><defs><linearGradient id="chr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfd"/><stop offset=".28" stop-color="#9ca2ab"/><stop offset=".46" stop-color="#2a2d33"/><stop offset=".6" stop-color="#d9dde3"/><stop offset=".8" stop-color="#5c616a"/><stop offset="1" stop-color="#eef1f4"/></linearGradient></defs><g fill="url(#chr)"><path d="M56.57 8.52A42 42 0 0 1 87.05 30.22A10.5 10.5 0 0 1 68.52 40.11A21 21 0 0 0 53.29 29.26Z"/><path d="M91.48 56.57A42 42 0 0 1 69.78 87.05A10.5 10.5 0 0 1 59.89 68.52A21 21 0 0 0 70.74 53.29Z"/><path d="M43.43 91.48A42 42 0 0 1 12.95 69.78A10.5 10.5 0 0 1 31.48 59.89A21 21 0 0 0 46.71 70.74Z"/><path d="M8.52 43.43A42 42 0 0 1 30.22 12.95A10.5 10.5 0 0 1 40.11 31.48A21 21 0 0 0 29.26 46.71Z"/></g></svg>
+  <div>
+    <div class="top"><svg viewBox="8 8 84 84" aria-hidden="true"><g fill="#fff"><path d="M56.57 8.52A42 42 0 0 1 87.05 30.22A10.5 10.5 0 0 1 68.52 40.11A21 21 0 0 0 53.29 29.26Z"/><path d="M91.48 56.57A42 42 0 0 1 69.78 87.05A10.5 10.5 0 0 1 59.89 68.52A21 21 0 0 0 70.74 53.29Z"/><path d="M43.43 91.48A42 42 0 0 1 12.95 69.78A10.5 10.5 0 0 1 31.48 59.89A21 21 0 0 0 46.71 70.74Z"/><path d="M8.52 43.43A42 42 0 0 1 30.22 12.95A10.5 10.5 0 0 1 40.11 31.48A21 21 0 0 0 29.26 46.71Z"/></g></svg><span><b>Tempo</b> · bilan du dimanche</span></div>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div>
+    <p class="wk"><span id="wkl">Semaine</span><span class="big num" id="wkn"></span></p>
+    <p class="ph" id="phrase"></p>
+    <p class="ex" id="ex" hidden>Données d’exemple</p>
+  </div>
+</section>
+
+<style>
+.cyc{display:grid;gap:6px;margin-top:6px}.cyc .lb{display:grid;gap:4px;font-size:12px;color:var(--mut)}.cyc .lb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cyc .cells{display:grid;gap:4px}.cyc .cells i{height:30px;border-radius:7px;background:var(--track)}.cyc .cells i.p{background:var(--ink)}.cyc .cells i.c{background:linear-gradient(180deg,#f3f5f8,#9ca2aa 55%,#e4e7ec);box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--ink)}
+.cyc .cells i.l{background-image:repeating-linear-gradient(135deg,transparent 0 4px,var(--line) 4px 6px)}.cyc .cells i.l.p{background-image:repeating-linear-gradient(135deg,#ffffff40 0 4px,transparent 4px 6px)}
+.cyc .ax{display:flex;justify-content:space-between;font:12px "Geist Mono",monospace;color:var(--mut)}
+.eng{list-style:none;margin:0;padding:0;display:grid;gap:10px}.eng li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:16px}.eng li small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.ok,.ko{width:30px;height:30px;border-radius:50%;display:grid;place-items:center}.ok{background:var(--good);color:#fff}.ko{box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad)}.ok svg,.ko svg{width:15px;height:15px}
+</style>
+<section class="card" id="s-cyc"><h2>Ton <b>cycle</b>.</h2><p class="sub" id="cyc-sub"></p><div class="cyc" id="cyc"></div></section>
+<style>
+.bt p{margin:0 0 12px;font-size:17px;line-height:1.62;color:var(--ink2);max-width:66ch}.bt p b{color:var(--ink);font-weight:600}
+.mc{display:grid;gap:12px;margin-top:20px}@media(min-width:700px){.mc{grid-template-columns:1fr 1fr}}
+.mc>div{padding:16px 18px;border-radius:18px;background:var(--track)}.mc h3{margin:0 0 10px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}.mc h3 i{width:10px;height:10px;border-radius:50%}
+.mc ul{margin:0;padding:0 0 0 18px;display:grid;gap:8px;font-size:15.5px;line-height:1.5;color:var(--ink2)}
+</style>
+<section class="card" id="s-bil"><h2>Ton <b>bilan</b>.</h2><p class="sub">Ce que je retiens de ta semaine, et pourquoi.</p><div class="bt" id="bil-t"></div><div class="mc" id="bil-mc"></div><div class="cnote" data-k="bilan"></div></section>
+<section class="card" id="s-eng"><h2>Tes <b>engagements</b>.</h2><p class="sub">Ce que tu avais promis dimanche dernier.</p><ul class="eng" id="eng"></ul></section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 10px;margin:0 0 18px}.kpi span{display:block;font-size:13px;color:var(--mut)}.kpi b{display:block;font-size:clamp(28px,6vw,40px);line-height:1.05}.kpi b small{font-size:.42em;color:var(--mut);letter-spacing:0;margin-left:3px}.kpi em{font-style:normal;font-size:13px}
+.fig{position:relative;height:220px}.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:var(--mut)}.leg i{display:inline-block;width:16px;height:0;border-top:2px solid var(--ink);vertical-align:middle;margin-right:6px}.leg i.d{border-top-style:dashed;border-color:var(--mut)}.leg i.p{border-top:2px dotted var(--ink2)}
+</style>
+<section class="card" id="s-traj"><h2>Ta <b>trajectoire</b>.</h2><p class="sub" id="traj-sub"></p>
+  <div class="kpis" id="traj-k"></div>
+  <div class="fig" id="wfig"><svg id="wsvg" role="img" aria-label="Poids moyen par semaine et projection jusqu’à la photo 2"></svg></div>
+  <div class="leg"><span><i></i>Ton poids, moyenne sur 7 jours</span><span><i class="d"></i>Le rythme visé</span><span><i class="p"></i>Ton rythme actuel, prolongé</span></div>
+<div class="cnote" data-k="trajectoire"></div></section>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.day{display:grid;justify-items:center;gap:6px;text-align:center}.day .d{font-size:12px;color:var(--mut)}
+.dot{width:100%;max-width:44px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--track);color:var(--mut)}.dot svg{width:42%;height:42%}
+.dot.f{background:var(--ink);color:var(--card)}.dot.z{background:transparent;box-shadow:inset 0 0 0 2px var(--bad);color:var(--bad)}.dot.b{background:transparent;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.dot.a{background:var(--mut);color:var(--card)}
+.day .t{font-size:11.5px;line-height:1.25;color:var(--ink2);word-break:break-word}.day .n{font-size:11px;color:var(--mut)}
+.score{display:flex;align-items:baseline;gap:10px;margin:0 0 18px}.score b{font-size:clamp(56px,12vw,78px);line-height:.9}.score span{color:var(--mut)}
+</style>
+<section class="card" id="s-sea"><h2>Tes <b>séances</b>.</h2><p class="sub" id="sea-sub"></p><div class="score" id="sea-score"></div><div class="days" id="sea-days"></div><div class="cnote" data-k="seances"></div></section>
+
+<style>
+.rows{display:grid;gap:16px}.row .h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.row .h span{font-size:15px}.row .h b{font-size:15px;font-weight:600;white-space:nowrap}
+.bar{position:relative;height:10px;border-radius:99px;background:var(--track);margin-top:8px;overflow:hidden}.bar i{position:absolute;top:0;bottom:0;left:0;border-radius:99px;background:var(--ink)}.bar i.g{background:var(--good)}.bar i.r{background:var(--bad)}
+.bar .band{position:absolute;top:0;bottom:0;background:var(--line);border-left:1.5px solid var(--mut);border-right:1.5px solid var(--mut)}.bar .mk{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ink)}
+.row .s{font-size:13px;color:var(--mut);margin-top:6px}.tro{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--warn);margin-left:8px}.tro svg{width:14px;height:14px}
+.plan{margin:0 0 22px;padding:16px;border-radius:16px;background:var(--track)}.plan .h b{font-size:28px;font-weight:200}
+</style>
+<section class="card" id="s-force"><h2>Ta <b>force</b>.</h2><p class="sub">Tes mouvements principaux, du début du cycle à aujourd’hui.</p><div class="plan row" id="force-plan"></div><div class="rows" id="force"></div><div class="cnote" data-k="force"></div></section>
+<div class="grid2">
+<section class="card" id="s-ser"><h2>Tes <b>priorités</b>.</h2><p class="sub">Séries dures cette semaine. La zone grise, c’est la cible : 10 à 20.</p><div class="rows" id="ser"></div><div class="cnote" data-k="series"></div></section>
+<section class="card" id="s-res"><h2>Ton <b>ressenti</b>.</h2><p class="sub">Tes notes de fin de séance, en moyenne sur 10.</p><div class="rows" id="res"></div><div id="res-al"></div><div class="cnote" data-k="ressenti"></div></section>
+</div>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:600px){.tiles.t4{grid-template-columns:repeat(4,minmax(0,1fr))}.tiles.t3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{padding:14px 14px 12px;border-radius:16px;background:var(--track)}.tile span{display:block;font-size:13px;color:var(--mut)}.tile b{display:block;font-size:clamp(30px,6vw,38px);line-height:1.1}.tile b small{font-size:.42em;color:var(--mut);letter-spacing:0;margin-left:3px}.tile em{display:block;font-style:normal;font-size:12.5px;margin-top:2px}
+.al{margin:16px 0 0;padding:12px 14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);font-size:14px;color:var(--ink2)}.al b{color:var(--bad);font-weight:600}
+.pips{display:flex;gap:6px;margin:6px 0 2px}.pips i{width:22px;height:22px;border-radius:50%;background:var(--track);box-shadow:inset 0 0 0 1.5px var(--line)}.pips i.on{background:var(--ink)}
+</style>
+<section class="card" id="s-corps"><h2>Ton <b>corps</b>.</h2><p class="sub" id="corps-sub"></p><div class="tiles t3" id="corps-k"></div><p class="sub" style="margin:22px 0 10px" id="mens-sub">Tes mensurations, avec la marge d’erreur du mètre ruban.</p><div class="tiles t4" id="mens"></div><div class="cnote" data-k="corps"></div></section>
+<div class="grid2">
+<section class="card" id="s-mid"><h2>Tes <b>midis</b>.</h2><p class="sub">Suivis par /recette.</p><div id="mid"></div><div class="cnote" data-k="midis"></div></section>
+<section class="card" id="s-som"><h2>Tes <b>nuits</b>.</h2><p class="sub">Ta montre, 7 dernières nuits.</p><div id="som"></div><div class="cnote" data-k="sommeil"></div></section>
+</div>
+
+<style>
+.lev{background:#0b0b0d;color:#f4f4f5;border-radius:24px;padding:clamp(22px,4vw,32px);position:relative;overflow:hidden}.lev .k{font-size:13px;color:#a1a1aa}.lev h3{margin:8px 0 8px;font-size:clamp(28px,6vw,40px);line-height:1.05;font-weight:700;letter-spacing:-.045em}.lev p{margin:0;font-size:17px;color:#d4d4d8;max-width:60ch}
+.dec{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:d}.dec li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:16.5px}.dec li small{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:var(--mut)}.dec li::before{counter-increment:d;content:counter(d);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--card);font-weight:600;font-size:15px}
+.defi{margin:22px 0 0;padding:20px;border-radius:18px;background:#0b0b0d;color:#f4f4f5}.defi span{font-size:13px;color:#a1a1aa}.defi b{display:block;margin-top:4px;font-size:clamp(24px,5vw,32px);line-height:1.15;font-weight:700;letter-spacing:-.04em;background:linear-gradient(180deg,#fff 0%,#e4e7ec 30%,#9ca2aa 60%,#f3f5f8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.next{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.nx{padding:10px 14px;border-radius:14px;background:var(--track);font-size:14px}.nx b{display:block;font-weight:600}.nx span{color:var(--mut);font-size:13px}
+</style>
+<style>
+.tips{display:grid;gap:12px}@media(min-width:760px){.tips{grid-template-columns:1fr 1fr}}
+.tip{padding:18px 18px 16px;border-radius:18px;background:var(--track);display:grid;gap:8px;align-content:start}.tip h3{margin:0;font-size:19px;line-height:1.25;font-weight:700;letter-spacing:-.02em}.tip .tg{font-size:12.5px;color:var(--mut)}
+.tip p{margin:0;font-size:15.5px;line-height:1.55;color:var(--ink2)}.tip p b{color:var(--ink);font-weight:600}
+</style>
+<section class="card" id="s-tips"><h2>Pour <b>performer</b>.</h2><p class="sub">Les réglages qui feront la différence cette semaine, tirés de tes chiffres.</p><div class="tips" id="tips"></div></section>
+<section class="lev" id="s-lev"><span class="k">Le levier n°1</span><h3 id="lev-t"></h3><p id="lev-p"></p><p class="base" id="lev-b" style="color:#a1a1aa!important" hidden></p></section>
+<section class="card" id="s-next"><h2>La semaine <b>prochaine</b>.</h2><p class="sub" id="next-sub">Ce qui change, et pourquoi.</p><ol class="dec" id="dec"></ol><div class="defi" id="defi"><span>Ton défi</span><b id="defi-t"></b></div><div class="next" id="next"></div></section>
+
+<style>
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:8px 6px 0;color:var(--mut);font-size:13px}.foot a{color:var(--ink);font-weight:600;text-decoration:none;padding:10px 16px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line)}.foot a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+</style>
+<style>
+.src{list-style:none;margin:0;padding:0;display:grid;gap:8px}.src li{display:grid;grid-template-columns:18px 1fr;gap:10px;font-size:15px;line-height:1.5;color:var(--ink2)}.src li svg{width:16px;height:16px;margin-top:3px;color:var(--mut)}
+</style>
+<section class="card" id="s-src"><h2>Sur quoi je me <b>base</b>.</h2><p class="sub">Les données de Tempo et les règles de ton cycle qui ont servi à ce bilan.</p><ul class="src" id="src"></ul></section>
+<footer class="foot"><span id="foot-t">Tempo · bilan préparé par /muscle</span><a id="open" href="https://durdos.github.io/Tempo/">Ouvrir Tempo</a></footer>
+</main>
+
+<!-- Les données de la semaine. /muscle remplace seulement ce bloc, en JSON valide. -->
+<script type="application/json" id="bilan">
+{}
+</script>
+<script>
+{
+const D = (() => { try { return JSON.parse(document.getElementById('bilan').textContent || '{}') } catch (e) { return {} } })();
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nf = (x, d = 0) => (x == null || isNaN(+x) ? '-' : (+x).toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d })).replace('-', '−');
+const sg = (x, d = 1) => (+x > 0 ? '+' : '') + nf(x, d);
+const MO = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+const pd = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null };
+const fd = (s, y) => { const d = pd(s); return d ? d.getDate() + (d.getDate() === 1 ? 'er' : '') + ' ' + MO[d.getMonth()] + (y ? ' ' + d.getFullYear() : '') : '' };
+const ICO = { ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', ko: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7 7 17"/></svg>', tro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>', dot: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>', ball: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 4v4l-3.5 2.5 1.3 4.2h4.4l1.3-4.2L12 8"/></svg>' };
+const hide = (id, cond) => { if (cond) $(id).hidden = true; return cond };
+const W = D.semaine || 1, N = D.semaines || 26;
+
+/* le titre */
+document.title = `Bilan S${W} · ${fd(D.du)}`;
+const VC = { 'DANS LES TEMPS': 'v-ok', 'EN RETARD': 'v-late', 'TROP VITE': 'v-fast' };
+$('chips').innerHTML = [D.verdict ? `<span class="chip ${VC[D.verdict] || 'v-na'}"><i></i>${esc(D.verdict.charAt(0) + D.verdict.slice(1).toLowerCase())}</span>` : '', D.du ? `<span class="chip">${esc(fd(D.du))} au ${esc(fd(D.au, true))}</span>` : '', D.bloc ? `<span class="chip">${esc(D.bloc)}</span>` : ''].join('');
+$('wkn').innerHTML = `${W}<small> sur ${N}</small>`;
+$('phrase').innerHTML = esc(D.phrase || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+$('ex').hidden = !D.exemple;
+if (D.tempo) $('open').href = D.tempo;
+
+/* le cycle */
+if (!hide('s-cyc', !N)) {
+  const bl = D.blocs || [], al = D.allegees || [];
+  const tpl = `grid-template-columns:repeat(${N},minmax(0,1fr))`;
+  const photo = D.photo2 ? fd(D.photo2, true) : '';
+  $('cyc-sub').textContent = `Semaine ${W} sur ${N}${photo ? ', photo 2 le ' + photo : ''}.`;
+  $('cyc').innerHTML = `<div class="lb" style="${tpl}">${bl.map((b) => `<span style="grid-column:${b.de}/${(b.a || b.de) + 1}">${esc(b.nom)}</span>`).join('')}</div>
+    <div class="cells" style="${tpl}">${Array.from({ length: N }, (_, i) => `<i class="${i + 1 < W ? 'p' : i + 1 === W ? 'c' : ''}${al.includes(i + 1) ? ' l' : ''}" title="Semaine ${i + 1}"></i>`).join('')}</div>
+    <div class="ax"><span>S1</span><span>S${N}</span></div>`;
+}
+
+/* les engagements */
+const E = D.engagements || [];
+if (!hide('s-eng', !E.length)) $('eng').innerHTML = E.map((e) => `<li><span class="${e.tenu ? 'ok' : 'ko'}" aria-label="${e.tenu ? 'Tenu' : 'Pas tenu'}">${e.tenu ? ICO.ok : ICO.ko}</span><div>${esc(e.texte)}${e.detail ? `<small>${esc(e.detail)}</small>` : ''}</div></li>`).join('');
+
+/* la trajectoire */
+const P = D.poids || {}, PS = (P.semaines || []).filter((x) => x && +x.kg);
+if (!hide('s-traj', !PS.length)) {
+  const last = PS[PS.length - 1], first = PS[0];
+  $('traj-sub').textContent = D.photo2 ? `Ton poids vers ta photo 2, le ${fd(D.photo2, true)}. Le but : environ ${nf(Math.abs(P.vise || 0.3), 1)} kg de moins par semaine, en gardant le muscle.` : '';
+  const k = [[`Ton rythme`, `${sg(P.rythme, 2)}<small>kg/sem.</small>`, P.vise != null ? `visé ${sg(P.vise, 1)}` : ''], [`Au ${fd(D.photo2)}, à ce rythme`, `${nf(P.projection, 1)}<small>kg</small>`, P.projection_visee ? `visé ${nf(P.projection_visee, 1)} kg` : ''], [`Moyenne 7 jours`, `${nf(last.kg, 1)}<small>kg</small>`, PS.length > 1 ? `${sg(last.kg - PS[PS.length - 2].kg, 1)} kg en 7 jours` : '']];
+  const good = P.rythme != null && P.vise != null && P.rythme <= P.vise / 2;
+  $('traj-k').innerHTML = k.map(([a, b, c], i) => `<div class="kpi"><span>${a}</span><b class="num">${b}</b><em class="${i === 0 ? (good ? 'up' : 'mu') : 'mu'}">${esc(c)}</em></div>`).join('');
+  const s = $('wsvg');
+  const draw = () => {
+    const w = s.clientWidth, h = s.clientHeight; if (!w) return;
+    const t0 = pd(first.lundi), tE = pd(D.photo2) || pd(last.lundi), tL = pd(last.lundi);
+    const wk = (d) => (d - t0) / 6048e5, X1 = Math.max(1, wk(tE));
+    const vise = first.kg + (P.vise || -0.3) * X1, proj = P.projection != null ? P.projection : last.kg;
+    const ys = PS.map((x) => +x.kg).concat([vise, proj]), lo = Math.min(...ys) - 0.6, hi = Math.max(...ys) + 0.6;
+    const pl = 8, pr = 52, pt = 14, pb = 26;
+    const vL = wk(tL), Wd = w - pl - pr, sp = vL > 0 && X1 > vL ? 0.42 : 1;
+    const x = (v) => (sp === 1 ? pl + (v / X1) * Wd : v <= vL ? pl + (v / vL) * sp * Wd : pl + sp * Wd + ((v - vL) / (X1 - vL)) * (1 - sp) * Wd), y = (v) => pt + (1 - (v - lo) / (hi - lo)) * (h - pt - pb);
+    const pts = PS.map((p) => [x(wk(pd(p.lundi))), y(+p.kg)]);
+    const ln = (a) => a.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('');
+    const xl = x(wk(tL));
+    let g = '';
+    for (let i = 0; i <= 3; i++) { const v = lo + ((hi - lo) * i) / 3, yy = y(v); g += `<line x1="${pl}" x2="${w - pr}" y1="${yy}" y2="${yy}" stroke="var(--line)"/><text x="${w - pr + 8}" y="${yy + 4}" font-size="11" font-family="Geist Mono,monospace" fill="var(--mut)">${nf(v, 1)}</text>`; }
+    g += `<line x1="${xl}" x2="${xl}" y1="${pt}" y2="${h - pb}" stroke="var(--line)" stroke-dasharray="2 3"/>`;
+    g += `<path d="M${x(0)} ${y(first.kg)}L${x(X1)} ${y(vise)}" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>`;
+    g += `<path d="M${xl} ${y(last.kg)}L${x(X1)} ${y(proj)}" stroke="var(--ink2)" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round" fill="none"/>`;
+    g += `<path d="${ln(pts)}" stroke="var(--ink)" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`;
+    g += pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 5 : 3}" fill="${i === pts.length - 1 ? 'var(--ink)' : 'var(--card)'}" stroke="var(--ink)" stroke-width="2"/>`).join('');
+    g += `<circle cx="${x(X1)}" cy="${y(proj)}" r="4" fill="var(--card)" stroke="var(--ink2)" stroke-width="2"/>`;
+    const lab = (xx, t, a) => `<text x="${xx}" y="${h - 6}" font-size="11" font-family="Geist Mono,monospace" fill="var(--mut)" text-anchor="${a}">${t}</text>`;
+    g += lab(pl, esc(fd(first.lundi)), 'start') + (xl - pl > 70 && x(X1) - xl > 70 ? lab(xl, 'cette sem.', 'middle') : '') + lab(w - pr, 'photo 2', 'end');
+    s.innerHTML = g;
+  };
+  const ro = new ResizeObserver(draw); ro.observe(s);
+}
+
+/* les séances */
+const S = D.seances || {};
+if (!hide('s-sea', !(S.jours || []).length && S.faites == null)) {
+  $('sea-sub').textContent = `Séances du cycle faites sur prévues${S.bonus ? `, et ${S.bonus} bonus` : ''}.`;
+  $('sea-score').innerHTML = `<b class="num">${nf(S.faites)}<small style="font-size:.4em"> sur ${nf(S.prevues)}</small></b><span>${S.faites >= S.prevues ? 'rien de zappé' : (S.prevues - S.faites) + ' zappée' + (S.prevues - S.faites > 1 ? 's' : '')}</span>`;
+  const ST = { faite: ['f', ICO.ok], zappee: ['z', ICO.ko], bonus: ['b', ICO.ok], autre: ['a', ICO.ball], repos: ['', ICO.dot] };
+  $('sea-days').innerHTML = (S.jours || []).map((j) => { const [c, i] = ST[j.etat] || ST.repos; return `<div class="day"><span class="d">${esc(j.jour)}</span><span class="dot ${c}" aria-label="${esc(j.etat || 'repos')}">${i}</span><span class="t">${esc(j.titre || (j.etat === 'repos' || !j.etat ? 'repos' : ''))}</span>${j.sensation ? `<span class="n">${nf(j.sensation)}/10</span>` : ''}</div>` }).join('');
+}
+
+/* la force */
+const F = D.force || {}, FM = F.mouvements || [];
+if (!hide('s-force', !FM.length)) {
+  if (F.plan != null && !hide('force-plan', F.actuel == null)) {
+    const m = Math.max(F.plan, F.actuel || 0, 1) * 1.1;
+    $('force-plan').innerHTML = `<div class="h"><span>Ta force contre le plan du cycle</span><b class="num">${sg(F.actuel, 1)} %</b></div><div class="bar"><i class="${F.attendu != null && F.actuel < F.attendu ? 'r' : 'g'}" style="width:${Math.max(0, (F.actuel / m) * 100)}%"></i>${F.attendu != null ? `<span class="mk" style="left:${(F.attendu / m) * 100}%"></span>` : ''}</div><div class="s">Objectif ${sg(F.plan, 0)} % à la fin du cycle${F.attendu != null ? `, attendu ${sg(F.attendu, 1)} % à ce stade (le trait)` : ''}.</div>`;
+  } else $('force-plan').hidden = true;
+  const lbl = (v) => (v < 0 ? `aide ${nf(-v, 1)} kg` : `${nf(v, 1)} kg`);
+  $('force').innerHTML = FM.map((m) => {
+    const d = m.depart ? ((m.actuel - m.depart) / Math.abs(m.depart)) * 100 : 0;
+    return `<div class="row"><div class="h"><span>${esc(m.nom)}${m.record ? `<span class="tro">${ICO.tro}record</span>` : ''}</span><b class="num ${d > 0.05 ? 'up' : d < -0.05 ? 'dn' : ''}">${sg(d, 1)} %</b></div><div class="bar"><i class="${d >= 0 ? 'g' : 'r'}" style="width:${Math.min(100, (Math.abs(d) / 15) * 100)}%"></i></div><div class="s">${lbl(m.depart)} → ${lbl(m.actuel)}</div></div>`;
+  }).join('');
+}
+
+/* les priorités et le ressenti */
+const SR = D.series || [];
+if (!hide('s-ser', !SR.length)) $('ser').innerHTML = SR.map((r) => { const M = 26, ok = r.n >= 10 && r.n <= 20; return `<div class="row"><div class="h"><span>${esc(r.muscle)}</span><b class="num ${ok ? '' : 'dn'}">${nf(r.n)} séries</b></div><div class="bar"><span class="band" style="left:${(10 / M) * 100}%;width:${(10 / M) * 100}%"></span><i style="width:${Math.min(100, (r.n / M) * 100)}%;opacity:.85"></i></div></div>` }).join('');
+const R = D.ressenti || {}, RK = [['sensation', 'Sensation', 'ça s’est bien passé ?'], ['plaisir', 'Plaisir', 'tu as aimé ?'], ['difficulte', 'Difficulté', 'l’effort, 10 = à fond'], ['fatigue', 'Fatigue', 'ça t’a vidé ?']].filter((k) => R[k[0]] != null);
+if (!hide('s-res', !RK.length)) {
+  $('res').innerHTML = RK.map(([k, l, q]) => `<div class="row"><div class="h"><span>${l} <span class="mu" style="font-size:13px">· ${q}</span></span><b class="num">${nf(R[k], 1)}</b></div><div class="bar"><i style="width:${R[k] * 10}%"></i></div></div>`).join('');
+  $('res-al').innerHTML = (R.alertes || []).map((a) => `<p class="al"><b>À revoir</b> · ${esc(a)}</p>`).join('');
+}
+
+/* le corps */
+const C = D.corps || {};
+if (!hide('s-corps', C.poids == null && !(C.mensurations || []).length)) {
+  $('corps-sub').textContent = 'La balance en tendance, jamais une pesée seule.';
+  const t = (l, v, u, d, du, good) => `<div class="tile"><span>${l}</span><b class="num">${v}<small>${u}</small></b>${d != null ? `<em class="${Math.abs(d) < 0.05 ? 'mu' : good ? 'up' : 'dn'}">${sg(d, 1)} ${du}</em>` : ''}</div>`;
+  $('corps-k').innerHTML = [C.poids != null ? t('Poids moyen', nf(C.poids, 1), 'kg', C.poids_avant != null ? C.poids - C.poids_avant : null, 'kg en 7 jours', C.poids - C.poids_avant <= 0) : '', C.muscle != null ? t('Muscle', nf(C.muscle, 1), 'kg', C.muscle_delta, 'kg en 4 sem.', C.muscle_delta >= 0) : '', C.gras != null ? t('Gras', nf(C.gras, 1), '%', C.gras_delta, 'pt en 4 sem.', C.gras_delta <= 0) : ''].join('');
+  const MS = C.mensurations || [];
+  if (!hide('mens', !MS.length)) {
+    if (C.date_mesures) $('mens-sub').textContent = `Tes mensurations du ${fd(C.date_mesures)}, avec la marge d’erreur du mètre ruban.`;
+    $('mens').innerHTML = MS.map((m) => { const inm = m.delta == null || Math.abs(m.delta) <= (m.marge || 1), want = /taille/i.test(m.zone) ? -1 : 1; return `<div class="tile"><span>${esc(m.zone)}</span><b class="num">${nf(m.cm, 1)}<small>cm</small></b><em class="${inm ? 'mu' : m.delta * want > 0 ? 'up' : 'dn'}">${m.delta == null ? 'première mesure' : Math.abs(m.delta) < 0.05 ? 'stable' : inm ? `${sg(m.delta, 1)} cm, dans la marge` : `${sg(m.delta, 1)} cm`}</em></div>` }).join('');
+  } else $('mens-sub').hidden = true;
+}
+
+/* les midis et les nuits */
+const MI = D.midis;
+if (!hide('s-mid', !MI)) $('mid').innerHTML = `<div class="tiles"><div class="tile"><span>Midis tenus</span><b class="num">${nf(MI.tenus)}<small>sur ${nf(MI.sur)}</small></b><div class="pips">${Array.from({ length: MI.sur || 4 }, (_, i) => `<i class="${i < MI.tenus ? 'on' : ''}"></i>`).join('')}</div></div><div class="tile"><span>Protéines par midi</span><b class="num">${nf(MI.proteines)}<small>g</small></b><em class="${MI.proteines >= 40 ? 'up' : 'dn'}">cible 40 g</em></div></div>`;
+const SO = D.sommeil;
+if (!hide('s-som', !SO)) { const m = SO.moyenne_min || 0, hh = Math.floor(m / 60), mm = Math.round(m % 60); $('som').innerHTML = `<div class="row"><div class="h"><span>Par nuit en moyenne</span><b class="num ${m >= 420 ? 'up' : m < 405 ? 'dn' : ''}" style="font-size:28px">${hh} h ${String(mm).padStart(2, '0')}</b></div><div class="bar"><i class="${m >= 420 ? 'g' : m < 405 ? 'r' : ''}" style="width:${Math.min(100, (m / 540) * 100)}%"></i><span class="mk" style="left:${(420 / 540) * 100}%"></span></div><div class="s">Le trait : 7 h de sommeil mesuré par ta montre, soit environ 8 h au lit.</div></div><div class="tiles" style="margin-top:16px">${SO.vfc_ecart != null ? `<div class="tile"><span>VFC</span><b class="num">${sg(SO.vfc_ecart, 0)}<small>ms</small></b><em class="${SO.vfc_ecart >= 0 ? 'up' : 'dn'}">vs ta normale</em></div>` : ''}${SO.pouls_ecart != null ? `<div class="tile"><span>Pouls au repos</span><b class="num">${sg(SO.pouls_ecart, 0)}<small>bpm</small></b><em class="${SO.pouls_ecart <= 0 ? 'up' : 'dn'}">vs ta normale</em></div>` : ''}</div>` }
+
+/* les textes du coach, partie par partie : ce que ça veut dire, et sur quoi il se base */
+const ICB = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>';
+const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(\d) h (\d)/g, '$1&nbsp;h&nbsp;$2').replace(/([\d,]) (?=(h|kg|g|cm|%|ms|bpm|min|s|reps?|séries?|secondes?)(?![\wà-ÿ]))/g, '$1&nbsp;');
+const paras = (t) => String(t || '').split(/\n{2,}/).filter((x) => x.trim()).map((x) => `<p>${md(x.trim())}</p>`).join('');
+const NO = D.notes || {};
+document.querySelectorAll('.cnote').forEach((el) => { const n = NO[el.dataset.k]; if (!n || (!n.texte && !n.base)) return; el.className = 'cn'; el.innerHTML = paras(n.texte) + (n.base ? `<p class="base">${ICB}<span>Basé sur : ${md(n.base)}</span></p>` : '') });
+const B = D.bilan || {};
+if (!hide('s-bil', !B.texte && !(B.marche || []).length && !(B.coince || []).length)) {
+  $('bil-t').innerHTML = paras(B.texte);
+  const li = (a) => (a || []).map((x) => `<li>${md(x)}</li>`).join('');
+  $('bil-mc').innerHTML = ((B.marche || []).length ? `<div><h3><i style="background:var(--good)"></i>Ce qui marche</h3><ul>${li(B.marche)}</ul></div>` : '') + ((B.coince || []).length ? `<div><h3><i style="background:var(--bad)"></i>Ce qui coince</h3><ul>${li(B.coince)}</ul></div>` : '');
+}
+const T = D.conseils || [];
+if (!hide('s-tips', !T.length)) $('tips').innerHTML = T.map((t) => `<div class="tip">${t.theme ? `<span class="tg">${esc(t.theme)}</span>` : ''}<h3>${esc(t.titre)}</h3>${t.pourquoi ? `<p><b>Pourquoi.</b> ${md(t.pourquoi)}</p>` : ''}${t.comment ? `<p><b>Comment.</b> ${md(t.comment)}</p>` : ''}${t.base ? `<p class="base">${ICB}<span>Basé sur : ${md(t.base)}</span></p>` : ''}</div>`).join('');
+const SC = D.sources || [];
+if (!hide('s-src', !SC.length)) $('src').innerHTML = SC.map((x) => `<li>${ICB}<span>${md(x)}</span></li>`).join('');
+
+/* le levier, les décisions, le défi, la semaine qui vient */
+const L = D.levier;
+if (!hide('s-lev', !L)) { $('lev-t').textContent = L.titre || ''; $('lev-p').textContent = L.texte || ''; if (L.base) { $('lev-b').hidden = false; $('lev-b').innerHTML = `${ICB}<span>Basé sur : ${md(L.base)}</span>` } }
+const DC = D.decisions || [];
+$('dec').innerHTML = DC.map((d) => typeof d === 'string' ? `<li>${md(d)}</li>` : `<li><div>${md(d.texte)}${d.pourquoi ? `<small>${md(d.pourquoi)}</small>` : ''}</div></li>`).join('');
+hide('defi', !D.defi); $('defi-t').textContent = D.defi || '';
+$('next').innerHTML = (D.prochaine || []).map((s) => `<div class="nx"><b>${esc(s.titre)}</b><span>${esc(s.jour)} ${esc(fd(s.date))}${s.heure ? ' · ' + esc(s.heure) : ''}</span></div>`).join('');
+hide('s-next', !DC.length && !D.defi && !(D.prochaine || []).length);
+$('foot-t').textContent = `Tempo · bilan de la semaine ${W}, préparé par /muscle${D.fait_le ? ' le ' + fd(D.fait_le) : ''}`;
+}
+</script>
+</body>
+</html>

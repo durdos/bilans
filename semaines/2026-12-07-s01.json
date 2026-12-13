@@ -1,0 +1,387 @@
+{
+ "semaine": 1,
+ "semaines": 26,
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "fait_le": "2026-12-13",
+ "cycle": "Se dessiner · jusqu’au 1er juin",
+ "bloc": "Bloc 1 · Bases et volume",
+ "blocs": [
+  {
+   "nom": "Bases et volume",
+   "de": 1,
+   "a": 7
+  },
+  {
+   "nom": "Force et intensité",
+   "de": 8,
+   "a": 13
+  },
+  {
+   "nom": "Volume et hypertrophie",
+   "de": 14,
+   "a": 19
+  },
+  {
+   "nom": "Définition",
+   "de": 20,
+   "a": 26
+  }
+ ],
+ "allegees": [
+  7,
+  13,
+  19
+ ],
+ "photo2": "2027-06-01",
+ "verdict": "EN RETARD",
+ "phrase": "4 séances sur 4 et des charges calées. **Maintenant : des séances qui construisent, et tes soirs.**",
+ "poids": {
+  "semaines": [
+   {
+    "lundi": "2026-11-16",
+    "kg": 83.9
+   },
+   {
+    "lundi": "2026-11-23",
+    "kg": 83.8
+   },
+   {
+    "lundi": "2026-11-30",
+    "kg": 83.2
+   },
+   {
+    "lundi": "2026-12-07",
+    "kg": 84.6
+   }
+  ],
+  "rythme": 0.1,
+  "vise": -0.3,
+  "projection": 86.1,
+  "projection_visee": 77.3
+ },
+ "seances": {
+  "faites": 4,
+  "prevues": 4,
+  "bonus": 0,
+  "jours": [
+   {
+    "jour": "lun",
+    "date": "2026-12-07",
+    "etat": "repos"
+   },
+   {
+    "jour": "mar",
+    "date": "2026-12-08",
+    "etat": "repos"
+   },
+   {
+    "jour": "mer",
+    "date": "2026-12-09",
+    "titre": "Haut A",
+    "etat": "faite",
+    "sensation": 8
+   },
+   {
+    "jour": "jeu",
+    "date": "2026-12-10",
+    "titre": "Foot",
+    "etat": "autre",
+    "sensation": 9
+   },
+   {
+    "jour": "ven",
+    "date": "2026-12-11",
+    "titre": "Bas A",
+    "etat": "faite",
+    "sensation": 8
+   },
+   {
+    "jour": "sam",
+    "date": "2026-12-12",
+    "titre": "Haut B",
+    "etat": "faite",
+    "sensation": 8
+   },
+   {
+    "jour": "dim",
+    "date": "2026-12-13",
+    "titre": "Bas B",
+    "etat": "faite",
+    "sensation": 9
+   }
+  ]
+ },
+ "force": {
+  "plan": 11,
+  "mouvements": [
+   {
+    "nom": "Développé couché",
+    "depart": 45,
+    "actuel": 45
+   },
+   {
+    "nom": "Front squat",
+    "depart": 50,
+    "actuel": 50
+   },
+   {
+    "nom": "Soulevé de terre roumain",
+    "depart": 70,
+    "actuel": 70
+   },
+   {
+    "nom": "Hip thrust",
+    "depart": 75,
+    "actuel": 75
+   }
+  ]
+ },
+ "series": [
+  {
+   "muscle": "Épaules",
+   "n": 16
+  },
+  {
+   "muscle": "Pecs",
+   "n": 7
+  },
+  {
+   "muscle": "Bras",
+   "n": 21
+  },
+  {
+   "muscle": "Dos",
+   "n": 10
+  }
+ ],
+ "ressenti": {
+  "sensation": 8.3,
+  "plaisir": 8.0,
+  "difficulte": 7.5,
+  "fatigue": 7.5,
+  "alertes": [
+   "Bas B dimanche : difficulté 5 et fatigue 5/10, tes jambes ne sont pas sorties cuites, et la fatigue est partie dans le haut du corps",
+   "Bas A vendredi : plaisir 6/10, les supersets t'ont donné l'impression de moins bosser"
+  ]
+ },
+ "corps": {
+  "poids": 84.6,
+  "poids_avant": 83.2,
+  "muscle": 64.0,
+  "muscle_delta": 0.1,
+  "gras": 20.4,
+  "gras_delta": 0.9,
+  "date_mesures": "2026-12-13",
+  "mensurations": [
+   {
+    "zone": "Bras",
+    "cm": 35.5,
+    "delta": 1,
+    "marge": 1
+   },
+   {
+    "zone": "Poitrine",
+    "cm": 96,
+    "delta": -1,
+    "marge": 1
+   },
+   {
+    "zone": "Taille",
+    "cm": 92,
+    "delta": -2,
+    "marge": 2
+   }
+  ]
+ },
+ "midis": {
+  "tenus": 10,
+  "sur": 10,
+  "proteines": 56
+ },
+ "sommeil": {
+  "moyenne_min": 422,
+  "vfc_ecart": 1,
+  "pouls_ecart": -2
+ },
+ "levier": {
+  "titre": "Tes soirs",
+  "texte": "Tes midis sont parfaits et ton poids ne bouge pas depuis 7 semaines : **ça se joue le soir**. 2 à 3 écarts cette semaine (burger, mayo, samoussas). Je ne te demande pas de régime : **un seul écart par semaine**, et cette semaine c'est ta soirée de Noël mercredi. Les autres soirs, viande ou poisson, féculent et ce que tu aimes à côté. Et tes pas : au moins 8 000 par jour.",
+  "base": "le levier n°1 de Tempo (midis tenus et 1 écart du soir par semaine au plus), tes 10 midis sur 10, ta tendance de poids sur 28 jours et ta réponse sur tes écarts."
+ },
+ "bilan": {
+  "texte": "Première semaine propre : **4 séances sur 4**, plus le foot (2 buts), rien de zappé. Tu as calé tes charges de référence et tu as pris du plaisir (8/10 en moyenne). Tes retours sont justes, et les chiffres disent pareil : trop de supersets, trop de finishers, des séances finies avant l'heure, et **7 séries de pecs seulement**, ta priorité n°2, pendant que les bras en prenaient 21.\n\nCe qui compte maintenant : la semaine 2 passe en **séries droites**, avec un exercice de plus et des dernières séries vraiment à l'échec. Et **le poids ne descend pas** : +0,1 kg par semaine sur 28 jours, 84,6 kg aujourd'hui. Tes midis sont parfaits, donc ça se joue le soir : mercredi, ta soirée de Noël sera ton seul écart.",
+  "marche": [
+   "**Régularité** : 4 séances sur 4 et le foot, rien de zappé",
+   "**Midis** : 10 sur 10 en 4 semaines, 56 g de protéines en moyenne pour 40 visés",
+   "**Sommeil** : 7 h 02 par nuit, une heure de plus que ta normale (5 h 58)",
+   "**Plaisir** : 8/10 en moyenne, sensation jamais sous 8"
+  ],
+  "coince": [
+   "**Poids** : +0,1 kg par semaine sur 28 jours, rien ne descend depuis fin octobre",
+   "**Pecs** : 7 séries dures, sous la cible de 10, alors que c'est ta priorité n°2",
+   "**Exécution** : un roumain sauté de 70 à 100 kg en pleine séance, et l'exécution qui a lâché",
+   "**Bas B** : difficulté et fatigue à 5/10, des jambes pas cuites"
+  ]
+ },
+ "notes": {
+  "trajectoire": {
+   "texte": "Ton poids **stagne** : +0,1 kg par semaine sur 28 jours, 84,6 kg de moyenne cette semaine contre 83,5 kg fin octobre. À ce rythme, tu arrives à **86,1 kg le 1er juin**, contre 77,3 kg au rythme visé.\n\nLes +1,4 kg de cette semaine sont en partie de l'eau : première vraie semaine de muscu, tes muscles stockent eau et glycogène, et 2 de tes 3 pesées tombent après des soirs chargés. Mais la stagnation date d'avant la muscu : c'est elle qu'on traite.",
+   "base": "tes 24 pesées du 25 octobre au 13 décembre, moyennées sur 7 jours ; la tendance sur 28 jours de Tempo et sa projection, ramenée au 1er juin ; la balance varie d'environ 1 kg d'un jour à l'autre, donc seule la tendance compte."
+  },
+  "seances": {
+   "texte": "Rien de zappé : mercredi, vendredi, samedi, dimanche, et le foot jeudi. Ta sensation ne descend jamais sous 8. Le Bas A est celui que tu as le moins aimé (plaisir 6/10) : les supersets t'ont donné l'impression de moins bosser. Le Bas B, sans superset ni finisher, a eu ta meilleure sensation (9/10), mais tes jambes ne sont pas sorties cuites.",
+   "base": "tes 4 séances faites en mode séance dans Tempo, tes notes de fin de séance et tes commentaires, et le foot de jeudi (79 min, 5-3)."
+  },
+  "force": {
+   "texte": "La semaine 1 cale les charges : **pas encore de progression à mesurer**, seulement tes références. Développé couché 45 kg × 6 avec 2 reps en réserve, front squat 50 kg × 5, hip thrust 75 kg × 8.\n\nLe roumain est le seul point dur : **100 kg × 6** en deuxième série, entre trois séries à 70 kg. Tu me l'as confirmé : à 100, l'exécution a lâché, et tu as bien fait de redescendre. On repart à 80 kg, et tu te filmes.",
+   "base": "tes séries réelles de la semaine, ta section CHARGES de Tempo, ta charge maximale estimée (charge × (1 + reps ÷ 30)) et la double progression de ton cycle."
+  },
+  "series": {
+   "texte": "**Les pecs sont en retard** : 7 séries dures, sous la cible de 10. Les bras en ont pris 21 parce qu'ils revenaient dans toutes les séances, et les élévations latérales trois fois. La semaine 2 rééquilibre : environ 13 séries pour les pecs, 13 pour les épaules, 12 pour les bras et 10 pour le dos.",
+   "base": "tes séries finies à 3 reps ou moins de l'échec, d'après tes lignes « Dernières séries », comptées par muscle, hors échauffement et finishers ; la cible est de 10 à 20 séries par muscle et par semaine."
+  },
+  "ressenti": {
+   "texte": "Plaisir 8/10, sensation 8,3 : tu aimes t'entraîner, c'est la base. Difficulté et fatigue (7,5) baissent à cause du dimanche, à 5 sur les deux : la force pure t'a plu, mais elle n'a pas vidé tes jambes. **Cuit, ça veut dire musculairement cuit** : les dernières séries d'isolation à l'échec font ce travail, pas le cardio.",
+   "base": "tes 4 notes de fin de séance (sensation, plaisir, difficulté, fatigue) sur tes 4 séances muscu, et tes commentaires de vendredi et dimanche."
+  },
+  "corps": {
+   "texte": "Le muscle tient (+0,1 kg sur 4 semaines), le gras aussi (+0,9 point) : **tout est dans la marge de la balance**. Bras +1 cm, poitrine −1, taille −2 : dans la marge, rien à conclure.\n\nLes épaules à 120 cm, +9 cm en une semaine, c'est **impossible : c'est le ruban, pas le muscle**. Je ne les affiche pas : remesure-les lundi matin.",
+   "base": "ta balance à impédance en tendance sur 4 semaines, et tes mensurations du 13 décembre comparées à celles du 6 ; marges du mètre ruban : 1 cm aux bras et à la poitrine, 1,5 cm aux épaules, 2 cm à la taille."
+  },
+  "midis": {
+   "texte": "**10 midis sur 10** en 4 semaines, 56 g de protéines en moyenne pour 40 visés, 698 kcal, dans la cible. Rien à corriger le midi. Le petit-déjeuner n'est pas obligatoire : ce qui compte, c'est le total de la journée, et une whey par jour le garantit.",
+   "base": "tes midis suivis par /recette sur 4 semaines, et ta réponse sur tes protéines hors midi."
+  },
+  "sommeil": {
+   "texte": "**Ton meilleur chiffre de la semaine** : 7 h 02 par nuit, pile sur l'objectif et une heure de plus que ta normale. VFC et pouls au repos à ta normale. Deux nuits sous 6 h 45 (5 h 05 et 5 h 35), aucune sous 4 h : rien ne change au volume. La nuit du 11 n'a pas été mesurée : garde ta montre.",
+   "base": "tes 5 nuits mesurées par ta montre sur les 7 derniers jours, comparées à ta normale des 30 derniers jours ; 7 h mesurées correspondent à environ 8 h au lit."
+  }
+ },
+ "conseils": [
+  {
+   "theme": "Entraînement",
+   "titre": "La dernière série d'isolation va à l'échec",
+   "pourquoi": "Dimanche, curl à la poulie et triceps finis à 2 reps ou plus en réserve, élévations latérales à 1 : fatigue 5/10. C'est la dernière série qui construit le muscle et qui te laisse cuit.",
+   "comment": "Sur chaque isolation, la dernière série continue jusqu'à la rep que tu ne peux plus faire proprement, puis la dégressive écrite (−25 %, encore à l'échec). Sur le premier exercice lourd, tu restes à 1 ou 2 reps en réserve.",
+   "base": "tes lignes « Dernières séries » de dimanche et ta fatigue de 5/10."
+  },
+  {
+   "theme": "Technique",
+   "titre": "Le roumain à 80 kg, filmé de profil",
+   "pourquoi": "100 kg × 6 dimanche, plus que ton record au soulevé de terre (80 kg × 4), et tu me l'as confirmé : l'exécution a lâché. À 80 kg propres, tu construis plus qu'à 100 kg bâclés.",
+   "comment": "Barre collée aux cuisses, genoux légèrement pliés et fixes, fesses en arrière, descente en 3 s jusqu'à mi-tibia, dos plat. Filme la 2e série de profil. Propre avec 2 reps en réserve à 8 : 85 kg la semaine d'après.",
+   "base": "tes séries de dimanche (70, 100, 70, 70 kg) et ton soulevé de terre du 19 novembre."
+  },
+  {
+   "theme": "Entraînement",
+   "titre": "Les séries de montée ne comptent plus",
+   "pourquoi": "Développé couché 40, 40, 45, 45 ; hip thrust 55, 70, 75, 75 ; leg curl 60, 70, 90 : tes premières séries étaient de l'échauffement, et ta vraie charge n'arrivait qu'à la fin.",
+   "comment": "Avant le premier exercice : 2 ou 3 séries d'approche (50 % × 8, 75 % × 3), puis toutes tes séries à la charge écrite. Si la 1re passe avec 3 reps en réserve, +2,5 kg en haut du corps ou +5 kg en bas pour les suivantes, une seule fois.",
+   "base": "tes séries réelles de la semaine et la double progression de ton cycle."
+  },
+  {
+   "theme": "Nutrition",
+   "titre": "Une whey par jour, à heure fixe",
+   "pourquoi": "Pas de petit-déjeuner, c'est ton choix et ça marche, si le total suit : il te faut environ 135 à 170 g de protéines par jour. Ton midi (56 g) et un dîner avec viande font environ 100 à 110 g : la whey comble l'écart.",
+   "comment": "Une dose, environ 25 à 30 g de protéines, chaque jour : après la séance les jours de salle, vers 16 h les autres jours. Ta brioche protéinée compte aussi.",
+   "base": "tes midis dans Tempo, ta réponse sur tes protéines hors midi et tes 84,6 kg (1,6 à 2 g par kilo et par jour)."
+  },
+  {
+   "theme": "Mental",
+   "titre": "Mercredi, tu profites, jeudi tu reprends",
+   "pourquoi": "Ta soirée de Noël tombe sans salle et la veille du foot. Un repas de fête ne ruine rien ; ce qui coûte, c'est de compenser ou de laisser filer jusqu'au week-end.",
+   "comment": "Mercredi, tu manges sans compter. Jeudi midi, ton batch comme prévu, pas de repas sauté pour rattraper, et le foot le soir. Si tu bois, un grand verre d'eau entre deux verres.",
+   "base": "ta réponse sur ta semaine, et tes midis prévus par /recette du 14 au 17 décembre."
+  }
+ ],
+ "decisions": [
+  {
+   "texte": "Un seul écart du soir : ta soirée de Noël mercredi",
+   "pourquoi": "Poids stable depuis 7 semaines avec des midis parfaits : c'est le levier n°1 de Tempo."
+  },
+  {
+   "texte": "8 000 pas minimum chaque jour, 10 000 visés",
+   "pourquoi": "Tu en fais déjà 10 000 : c'est ta meilleure dépense, et elle ne coûte rien à ta récup."
+  },
+  {
+   "texte": "Séries droites, zéro superset, 6 à 7 exercices, cardio 10 min le lundi seulement",
+   "pourquoi": "Tes retours, et 7 séries de pecs seulement : plus de temps passé à construire du muscle."
+  },
+  {
+   "texte": "Remesure tes épaules lundi matin, à jeun, 3 fois, garde la médiane",
+   "pourquoi": "120 cm, +9 cm en une semaine : la mesure est fausse et fausserait tout le suivi."
+  }
+ ],
+ "defi": "4 × 8 au développé couché à 45 kg, descente en 3 s",
+ "prochaine": [
+  {
+   "jour": "lun",
+   "date": "2026-12-14",
+   "titre": "Haut A",
+   "heure": "19:30"
+  },
+  {
+   "jour": "mar",
+   "date": "2026-12-15",
+   "titre": "Bas A",
+   "heure": "19:30"
+  },
+  {
+   "jour": "sam",
+   "date": "2026-12-19",
+   "titre": "Haut B",
+   "heure": "10:00"
+  },
+  {
+   "jour": "dim",
+   "date": "2026-12-20",
+   "titre": "Bas B",
+   "heure": "10:30"
+  }
+ ],
+ "sources": [
+  "**Séances** : tes 4 séances muscu faites en mode séance (9, 11, 12 et 13 décembre), avec leurs séries réelles et tes 4 notes, et le foot du 10",
+  "**Charges** : ta section CHARGES de Tempo, dont ton soulevé de terre de 80 kg × 4 du 19 novembre",
+  "**Corps** : 24 pesées du 25 octobre au 13 décembre, et tes mensurations du 22 novembre au 13 décembre",
+  "**Nuits** : 5 nuits mesurées par ta montre sur 7, et ta normale des 30 derniers jours",
+  "**Midis** : tes 10 midis suivis par /recette sur 4 semaines",
+  "**Agenda** : vide cette semaine, à part ton foot de jeudi 17 à 19 h 35",
+  "**Tes réponses** à ce bilan : jours, foot, forme, soirée de Noël, protéines, écarts, charges de dimanche (et ta précision sur le roumain), photo de départ, et tes 10 000 pas par jour",
+  "**Tes retours** sur la semaine : supersets, finishers, durée, exercices incontournables, exigence",
+  "**Les règles de ton cycle** : double progression, 10 à 20 séries par muscle, marges d'erreur du corps, objectif −0,3 kg par semaine"
+ ],
+ "tempo": "https://durdos.github.io/Tempo/",
+ "sheet": {
+  "semaine": "2026-12-07",
+  "fait_le": "2026-12-13",
+  "reponses": {
+   "jours": "Lun, mar 19:30, sam, dim (pas de salle mercredi)",
+   "foot": "Confirmé",
+   "forme": "En forme",
+   "contraintes": "Mercredi soirée de Noël, pas de salle ; amis le week-end du 26-27",
+   "proteines": "Tous les jours (pas de petit-déjeuner, whey et viande le soir)",
+   "ecarts": "2 ou 3 (burger samedi, mayo vendredi, samoussas)"
+  },
+  "constat": "4 séances sur 4 plus le foot, charges de référence calées, plaisir 8/10. Mais 7 séries de pecs seulement (bras 21), roumain sauté à 100 kg en pleine séance, Bas B sans jambes cuites (fatigue 5). Poids qui stagne : +0,1 kg par semaine sur 28 jours, 84,6 kg, avec des midis parfaits (10 sur 10, 56 g). Sommeil 7 h 02. Environ 10 000 pas par jour.",
+  "levier": "Les soirs : un seul écart par semaine (cette semaine, la soirée de Noël mercredi) et 8 000 pas minimum par jour.",
+  "engagements": [],
+  "chiffres": {
+   "seances": "4 sur 4 + foot",
+   "poids": "84,6 kg (+1,4)",
+   "tendance": "+0,1 kg par semaine",
+   "sommeil": "7 h 02",
+   "series": "épaules 16 · pecs 7 · bras 21 · dos 10",
+   "force": "semaine de référence",
+   "midis": "10 sur 10 · 56 g"
+  },
+  "lien": "https://claude.ai/artifact/1MsYmSPD1ZAR7UpAkYga8i",
+  "decisions": [
+   "Un seul écart du soir : la soirée de Noël mercredi",
+   "8 000 pas minimum chaque jour, 10 000 visés (à me donner dimanche)",
+   "Séries droites, zéro superset, 6 à 7 exercices, cardio 10 min le lundi seulement",
+   "Remesurer les épaules lundi matin, à jeun, 3 fois, médiane"
+  ],
+  "defi": "4 × 8 au développé couché à 45 kg, descente en 3 s"
+ }
+}

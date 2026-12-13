@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mes bilans du dimanche</title>
+<meta name="claude:search" content="La liste des bilans du dimanche de Tempo, une carte par semaine de musculation, du plus récent au plus ancien. Chaque carte donne la trajectoire, la phrase du coach, le levier et le défi, et ouvre le bilan complet en infographie.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f3,#09090b);--card:light-dark(#fff,#141417);--ink:light-dark(#0c0c0e,#f4f4f5);--ink2:light-dark(#3c3c43,#c9c9cf);--mut:light-dark(#76767e,#8b8b93);--line:light-dark(#0c0c0e14,#ffffff14);--good:light-dark(#178a5c,#3ecf8e);--bad:light-dark(#cf3b3b,#ff6b6b);--warn:light-dark(#b7791f,#f2c46b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 14px 40px;display:grid;gap:14px}
+header{background:#0b0b0d;color:#f4f4f5;border-radius:28px;padding:clamp(24px,5vw,40px)}
+header h1{margin:0;font-size:clamp(32px,7vw,48px);line-height:1.05;font-weight:250;letter-spacing:-.04em}header h1 b{font-weight:700}
+header p{margin:12px 0 0;color:#b4b4bb;max-width:52ch}
+.card{display:block;background:var(--card);border-radius:24px;padding:clamp(20px,4vw,28px);color:inherit;text-decoration:none;box-shadow:0 1px 2px #0000000d}
+.card:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.h{display:flex;justify-content:space-between;gap:10px;font-size:14px}.s{color:var(--mut)}.v{font-weight:600}
+h2{margin:6px 0 8px;font-size:clamp(24px,5vw,30px);font-weight:250;letter-spacing:-.04em;line-height:1.1}
+p{margin:0;color:var(--ink2)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:15px}dt{color:var(--mut)}dd{margin:0}
+.go{display:inline-block;margin-top:14px;font-weight:600}
+.up{color:var(--good)}.dn{color:var(--bad)}.warn{color:var(--warn)}.mu{color:var(--mut)}
+footer{color:var(--mut);font-size:13px;text-align:center;padding-top:6px}footer a{color:inherit}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><h1>Mes bilans <b>du dimanche</b></h1><p>Une semaine de muscu par carte, jusqu'à la photo 2 du 1er juin 2027. Gardés ici, en dehors de Claude.</p></header>
+<a class="card" href="semaines/2026-12-07-s01.html">
+<div class="h"><span class="s">Semaine 1</span><span class="v dn">En retard</span></div>
+<h2>7 déc. au 13 déc.</h2>
+<p>4 séances sur 4 et des charges calées. Maintenant : des séances qui construisent, et tes soirs.</p>
+<dl><dt>Levier</dt><dd>Tes soirs</dd><dt>Défi</dt><dd>4 × 8 au développé couché à 45 kg, descente en 3 s</dd></dl>
+<span class="go">Lire le bilan →</span></a>
+<footer>1 bilan(s) · <a href="https://durdos.github.io/Tempo/">Ouvrir Tempo</a> · <a href="index.json">données</a></footer>
+</main>
+</body>
+</html>

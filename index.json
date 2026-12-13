@@ -1,0 +1,20 @@
+[
+ {
+  "semaine": 1,
+  "du": "2026-12-07",
+  "au": "2026-12-13",
+  "fait_le": "2026-12-13",
+  "verdict": "EN RETARD",
+  "phrase": "4 séances sur 4 et des charges calées. Maintenant : des séances qui construisent, et tes soirs.",
+  "levier": "Tes soirs",
+  "defi": "4 × 8 au développé couché à 45 kg, descente en 3 s",
+  "decisions": [
+   "Un seul écart du soir : ta soirée de Noël mercredi",
+   "8 000 pas minimum chaque jour, 10 000 visés",
+   "Séries droites, zéro superset, 6 à 7 exercices, cardio 10 min le lundi seulement",
+   "Remesure tes épaules lundi matin, à jeun, 3 fois, garde la médiane"
+  ],
+  "page": "semaines/2026-12-07-s01.html",
+  "donnees": "semaines/2026-12-07-s01.json"
+ }
+]
