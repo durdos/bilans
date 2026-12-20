@@ -1,0 +1,463 @@
+{
+ "semaine": 2,
+ "semaines": 26,
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "fait_le": "2026-12-20",
+ "cycle": "Se dessiner · jusqu’au 1er juin",
+ "bloc": "Bloc 1 · Bases et volume",
+ "blocs": [
+  {
+   "nom": "Bases et volume",
+   "de": 1,
+   "a": 7
+  },
+  {
+   "nom": "Force et intensité",
+   "de": 8,
+   "a": 13
+  },
+  {
+   "nom": "Volume et hypertrophie",
+   "de": 14,
+   "a": 19
+  },
+  {
+   "nom": "Définition",
+   "de": 20,
+   "a": 26
+  }
+ ],
+ "allegees": [
+  7,
+  13,
+  19
+ ],
+ "photo2": "2027-06-01",
+ "verdict": "EN RETARD",
+ "phrase": "Tu ne régresses pas, tu t'ennuies : la force monte, mais tes séances étaient trop sages. **Semaine 3 : plus lourd, plus de séries, l'échec pour de vrai.**",
+ "engagements": [
+  {
+   "texte": "Un seul écart du soir (la soirée de Noël mercredi)",
+   "tenu": false,
+   "detail": "2 ou 3 écarts"
+  },
+  {
+   "texte": "8 000 pas minimum chaque jour",
+   "tenu": false,
+   "detail": "environ 10 000 en moyenne, mais jeudi et samedi sans marche"
+  },
+  {
+   "texte": "Séries droites, 6 à 7 exercices, cardio le lundi seulement",
+   "tenu": true,
+   "detail": "respecté sur les 5 séances"
+  },
+  {
+   "texte": "Remesurer les épaules à jeun, 3 fois, garder la médiane",
+   "tenu": true,
+   "detail": "112 cm le 20 (le 120 du 13 était faux)"
+  },
+  {
+   "texte": "4 × 8 au développé couché à 45 kg",
+   "tenu": false,
+   "detail": "fait à 50 kg : 6, 6, 8, 8. Plus lourd, pas encore le 4 × 8"
+  }
+ ],
+ "poids": {
+  "semaines": [
+   {
+    "lundi": "2026-11-16",
+    "kg": 83.9
+   },
+   {
+    "lundi": "2026-11-23",
+    "kg": 83.8
+   },
+   {
+    "lundi": "2026-11-30",
+    "kg": 83.2
+   },
+   {
+    "lundi": "2026-12-07",
+    "kg": 84.6
+   },
+   {
+    "lundi": "2026-12-14",
+    "kg": 85.3
+   }
+  ],
+  "rythme": 0.5,
+  "vise": -0.3,
+  "projection": 96.9,
+  "projection_visee": 78.3
+ },
+ "seances": {
+  "faites": 4,
+  "prevues": 4,
+  "bonus": 1,
+  "jours": [
+   {
+    "jour": "lun",
+    "date": "2026-12-14",
+    "titre": "Développé couché et incliné haltères",
+    "etat": "faite",
+    "sensation": 8
+   },
+   {
+    "jour": "mar",
+    "date": "2026-12-15",
+    "titre": "Front squat et presse à cuisses",
+    "etat": "faite",
+    "sensation": 8
+   },
+   {
+    "jour": "mer",
+    "date": "2026-12-16",
+    "etat": "repos"
+   },
+   {
+    "jour": "jeu",
+    "date": "2026-12-17",
+    "titre": "Dips et landmine press",
+    "etat": "bonus",
+    "sensation": 4
+   },
+   {
+    "jour": "ven",
+    "date": "2026-12-18",
+    "etat": "repos"
+   },
+   {
+    "jour": "sam",
+    "date": "2026-12-19",
+    "titre": "Traction assistée et rowing haltère",
+    "etat": "faite",
+    "sensation": 6
+   },
+   {
+    "jour": "dim",
+    "date": "2026-12-20",
+    "titre": "Soulevé de terre roumain et hip thrust",
+    "etat": "faite",
+    "sensation": 5
+   }
+  ]
+ },
+ "force": {
+  "plan": 11,
+  "actuel": 9.6,
+  "attendu": 0.4,
+  "mouvements": [
+   {
+    "nom": "Développé couché",
+    "depart": 45,
+    "actuel": 50,
+    "record": true
+   },
+   {
+    "nom": "Front squat",
+    "depart": 50,
+    "actuel": 50
+   },
+   {
+    "nom": "Soulevé de terre roumain",
+    "depart": 70,
+    "actuel": 80,
+    "record": true
+   },
+   {
+    "nom": "Hip thrust",
+    "depart": 75,
+    "actuel": 80,
+    "record": true
+   }
+  ]
+ },
+ "series": [
+  {
+   "muscle": "Épaules",
+   "n": 16
+  },
+  {
+   "muscle": "Pecs",
+   "n": 23
+  },
+  {
+   "muscle": "Bras",
+   "n": 12
+  },
+  {
+   "muscle": "Dos",
+   "n": 10
+  }
+ ],
+ "ressenti": {
+  "sensation": 6.2,
+  "plaisir": 6.6,
+  "difficulte": 4.8,
+  "fatigue": 4.2,
+  "alertes": [
+   "Bonus pecs jeudi : sensation 4, plaisir 5, fatigue 2/10. Seuls les pompes et le gainage étaient durs, aucune sensation sur les pecs",
+   "Bas B dimanche : plaisir 4, difficulté 3, fatigue 3/10. Les jambes n'ont rien senti, la barre du hip thrust faisait plus mal que l'exercice"
+  ]
+ },
+ "corps": {
+  "poids": 85.3,
+  "poids_avant": 84.6,
+  "muscle": 64.3,
+  "muscle_delta": 0.7,
+  "gras": 20.7,
+  "gras_delta": 0.5,
+  "date_mesures": "2026-12-20",
+  "mensurations": [
+   {
+    "zone": "Épaules",
+    "cm": 112,
+    "delta": 1,
+    "marge": 1.5
+   },
+   {
+    "zone": "Poitrine",
+    "cm": 96,
+    "delta": -1,
+    "marge": 1
+   },
+   {
+    "zone": "Bras",
+    "cm": 36,
+    "delta": 1.5,
+    "marge": 1
+   },
+   {
+    "zone": "Taille",
+    "cm": 93,
+    "delta": -1,
+    "marge": 2
+   }
+  ]
+ },
+ "midis": {
+  "tenus": 4,
+  "sur": 4,
+  "proteines": 53
+ },
+ "sommeil": {
+  "moyenne_min": 467,
+  "vfc_ecart": 10,
+  "pouls_ecart": -1
+ },
+ "levier": {
+  "titre": "Tes soirs",
+  "texte": "Tes midis sont parfaits (14 sur 14, 55 g de protéines) et pourtant ton poids monte de **0,5 kg par semaine**. Les séances ne font pas grossir : **ça se joue le soir et le week-end**, 2 ou 3 écarts cette semaine. Semaine de Noël : **le 24 et le 25 sont libres**, sans culpabilité et sans compenser le lendemain. Les 5 autres soirs, viande ou poisson, un féculent, des légumes, et ta whey.",
+  "base": "le levier n°1 du tableau de bord de Tempo (écarts du soir à 1 par semaine au plus), tes 14 midis sur 14 en 4 semaines, ta tendance de poids sur 28 jours et ta réponse « 2 ou 3 » sur tes écarts."
+ },
+ "bilan": {
+  "texte": "Tu as raison sur le fond : **tu finis tes séances trop frais**, et les chiffres le disent avant toi. Difficulté moyenne **4,8/10** et fatigue **4,2/10**, contre 7,5 et 7,5 la semaine 1. Séances bouclées en 43 à 52 minutes au lieu de 60 à 75, et **11 exercices finis avec 2 reps ou plus en réserve**. Quand on a retiré les supersets et les finishers, il fallait monter les charges et les séries pour compenser : je ne l'ai pas assez fait, et le 45 kg écrit au développé couché était trop bas (tu as fait 50).\n\nPar contre, **tu ne régresses pas** : développé couché 45 → 50 kg, roumain 70 → 80 kg, hip thrust 75 → 80 kg, presse à 180 kg. Les courbatures disparaissent quand le corps s'habitue : ce n'est pas un signe de progrès. Le vrai problème pour ta photo 2, c'est **le poids qui monte de 0,5 kg par semaine** avec des midis parfaits : ça vient des soirs, pas de la salle.",
+  "marche": [
+   "**Régularité** : 4 séances sur 4 et une bonus, rien de zappé",
+   "**Force** : 3 mouvements principaux sur 4 en hausse, de 5 à 10 kg",
+   "**Midis** : 4 sur 4, 53 g de protéines en moyenne pour 40 visés",
+   "**Protéines hors midi** : tous les jours"
+  ],
+  "coince": [
+   "**Intensité** : difficulté 4,8/10 et fatigue 4,2/10 en moyenne",
+   "**Poids** : +0,5 kg par semaine sur 28 jours, 85,3 kg",
+   "**Soirs** : 2 ou 3 écarts pour 1 prévu",
+   "**Roumain** : sur la vidéo, la barre descend au sol, genoux pliés : c'est un soulevé de terre",
+   "**Sommeil** : 3 nuits mesurées sur 7"
+  ]
+ },
+ "notes": {
+  "trajectoire": {
+   "texte": "Ton poids **monte** : 83,2 kg de moyenne fin novembre, 84,6 la semaine dernière, **85,3** cette semaine. +2,1 kg en deux semaines, c'est au-dessus du bruit de la balance (±1 kg), et le gras de la balance monte avec (19,2 → 20,7 %). La créatine n'explique plus ça : tu la prends depuis fin octobre, son effet est stable.\n\nLa projection à **96,9 kg le 1er juin** est une droite tirée sur 4 semaines : elle ne veut rien dire en soi. Ce qui compte : la courbe doit repartir vers le bas, environ −0,3 kg par semaine, pour viser **78,3 kg le 1er juin**.",
+   "base": "tes pesées du 17 novembre au 20 décembre, moyennées sur 7 jours ; la tendance sur 28 jours du tableau de bord de Tempo, ramenée au 1er juin ; une marge d'environ 1 kg d'un jour à l'autre."
+  },
+  "seances": {
+   "texte": "**4 sur 4 et une bonus**, aucune séance zappée : la régularité n'est pas le problème. La bonus de jeudi et le Bas B de dimanche sont les deux séances ratées en qualité : sensation 4 et 5, plaisir 5 et 4. La semaine prochaine passe à **5 séances** (pas de salle le 24 et le 25).",
+   "base": "tes 5 séances faites en mode séance dans Tempo, avec tes séries réelles et tes notes de fin de séance."
+  },
+  "force": {
+   "texte": "Tu es **au-dessus du plan** : +9,6 % de force estimée en moyenne sur tes 4 mouvements principaux, quand le cycle vise +11 % en 26 semaines. Attention, la semaine 1 servait à caler les charges : une bonne partie de ce bond vient de charges de départ trop prudentes, pas d'une semaine miracle. **Le front squat n'a pas bougé** (4 × 5 à 50 kg), avec la dernière série à l'échec un soir de stress et de grosse journée : on garde 50 kg et on vise 6 reps.",
+   "base": "ta charge maximale estimée (charge × (1 + reps ÷ 30)) sur ta meilleure série de la semaine 1 et de la semaine 2 : développé couché 45 × 6 puis 50 × 8, roumain 70 × 6 puis 80 × 6, hip thrust 75 × 8 puis 80 × 8, front squat 50 × 5 les deux semaines."
+  },
+  "series": {
+   "texte": "Sur le papier, le volume est là : **23 séries de pecs** (contre 7 la semaine 1), 16 d'épaules, 12 de bras, 10 de dos. Mais beaucoup ont fini avec **2 reps ou plus en réserve** (dips, pec deck, militaire, pec deck inversé, hip thrust) : ce ne sont pas toutes de vraies séries dures. Le problème n'est pas le nombre, c'est l'intensité de la dernière série.",
+   "base": "tes séries de travail de la semaine par muscle, et ta ligne « Dernières séries » de chaque séance dans Tempo ; une série dure se finit à 3 reps ou moins de l'échec."
+  },
+  "ressenti": {
+   "texte": "**C'est le signal de la semaine.** Difficulté 4,8 et fatigue 4,2 sur 10, quand on vise 8 ou plus. La semaine 1, avec supersets et finishers, tu étais à 7,5 et 7,5. En séries droites, il fallait des charges plus lourdes et plus de séries pour compenser : ça n'a pas été fait. Le plaisir suit la même pente (9, 9, 5, 6, 4) : **une séance facile, c'est une séance que tu n'aimes pas**.",
+   "base": "tes 4 notes de fin de séance sur les 5 séances de la semaine 2, comparées aux 4 séances de la semaine 1."
+  },
+  "corps": {
+   "texte": "Les bras prennent **+1,5 cm** depuis le 6 décembre, au-dessus de la marge et confirmé sur deux mesures. Mais ton poids et ton gras montent aussi : une partie peut être du gras, à confirmer avec la photo du mois. **Poitrine, épaules et taille restent dans la marge d'erreur**, rien à conclure. Le muscle de la balance (+0,7 kg sur 28 jours) reste dans sa marge de ±2 points : on ne s'en sert pas pour décider.",
+   "base": "tes mensurations du 20 décembre contre celles du 6 décembre (début du cycle) ; marges du mètre ruban : 1 cm aux bras et à la poitrine, 1,5 cm aux épaules, 2 cm à la taille ; ta balance à impédance en tendance sur 4 semaines."
+  },
+  "midis": {
+   "texte": "**4 midis sur 4** cette semaine, 53 g de protéines et 645 kcal en moyenne, et 14 sur 14 sur 4 semaines. Rien à changer à midi : c'est le reste de la journée qui fait la différence.",
+   "base": "tes midis suivis par /recette du 14 au 18 décembre, et les 4 dernières semaines."
+  },
+  "sommeil": {
+   "texte": "Les nuits mesurées sont bonnes : **7 h 47** en moyenne, VFC 10 ms au-dessus de ta normale, pouls au repos stable. Mais **3 nuits sur 7 seulement** : impossible de juger ta récup avec ça. Porte ta montre toutes les nuits.",
+   "base": "tes nuits du 14, du 16 et du 20 décembre mesurées par ta montre, comparées à ta normale des 30 jours d'avant (6 h 14, VFC 65 ms, pouls 51)."
+  }
+ },
+ "conseils": [
+  {
+   "theme": "Entraînement",
+   "titre": "La dernière série d'isolation va vraiment à l'échec",
+   "pourquoi": "11 exercices finis avec 2 reps ou plus en réserve cette semaine, et aucune dégressive notée. C'est là que tu perds la pompe et la fatigue.",
+   "comment": "Dernière série : tu continues jusqu'à ne plus pouvoir faire une rep propre. Tout de suite, tu enlèves 25 % de la charge et tu repars à l'échec, sans repos. Dans Tempo, note « à l'échec » sur la dernière série.",
+   "base": "ta ligne « Dernières séries » des 5 séances de la semaine 2."
+  },
+  {
+   "theme": "Technique",
+   "titre": "Le roumain s'arrête à mi-tibia",
+   "pourquoi": "Sur ta vidéo, la barre touche le sol et tes genoux plient beaucoup : c'est un soulevé de terre, les ischios travaillent moins et le bas du dos prend plus.",
+   "comment": "Genoux légèrement fléchis et fixes, tu pousses les hanches loin derrière, la barre glisse contre les cuisses et s'arrête à mi-tibia. 3 secondes pour descendre, 1 seconde de pause, tu remontes en serrant les fessiers. Si le dos s'arrondit ou que la barre veut toucher le sol, 70 kg. Filme-toi de profil, à hauteur de hanche.",
+   "base": "ta vidéo du 20 décembre (filmée de face), et tes 4 × 6 à 80 kg."
+  },
+  {
+   "theme": "Entraînement",
+   "titre": "La 1re série décide de la charge",
+   "pourquoi": "Tu as fini les séances frais avec des charges trop sages. À l'inverse, monter à l'ego casse l'exécution.",
+   "comment": "Si ta 1re série passe avec 3 reps ou plus en réserve : +2,5 kg en haut du corps, +5 kg en bas du corps pour les séries suivantes, une seule fois. Sinon, tu gardes la charge écrite.",
+   "base": "la double progression de ton cycle, et tes séries de la semaine 2."
+  },
+  {
+   "theme": "Nutrition",
+   "titre": "Noël : deux repas de fête, pas sept",
+   "pourquoi": "Le poids monte de 0,5 kg par semaine avec des midis parfaits : ça se joue le soir.",
+   "comment": "Le 24 et le 25, tu profites, sans compenser le 26. Les autres soirs : viande ou poisson, un féculent, des légumes, et ta whey comme d'habitude. Les apéros du 26 et du 27 avec tes amis : un verre, pas la soirée entière.",
+   "base": "le tableau de bord de Tempo, tes 14 midis sur 14 et ta réponse « 2 ou 3 écarts »."
+  },
+  {
+   "theme": "Récupération",
+   "titre": "20 minutes à pied les jours sans marche",
+   "pourquoi": "Environ 10 000 pas en moyenne, mais jeudi et samedi presque rien. Ton heure de vélo par semaine pour aller à la salle aide, mais ne remplace pas la marche quotidienne.",
+   "comment": "Les jours de télétravail ou de repos, 20 minutes de marche après le déjeuner ou en fin de journée : c'est environ 2 500 pas. Et ta montre au poignet toutes les nuits, pour qu'on voie enfin tes 7 nuits.",
+   "base": "tes réponses sur tes pas et ton vélo, et tes 3 nuits mesurées sur 7."
+  }
+ ],
+ "sources": [
+  "**Séances** : tes 5 séances de la semaine 2 et tes 4 séances de la semaine 1 dans Tempo, avec séries réelles, notes de fin de séance et dernières séries",
+  "**Vidéo** : ton soulevé de terre roumain du 20 décembre, filmé de face",
+  "**Corps** : tes pesées du 17 novembre au 20 décembre, et tes mensurations du 22 novembre au 20 décembre",
+  "**Nuits** : 3 nuits mesurées par ta montre (14, 16 et 20 décembre)",
+  "**Midis** : tes midis suivis par /recette",
+  "**Agenda** : ta semaine du 21 au 27 décembre, vide, et tes indisponibilités du 24 et du 25",
+  "**Tes réponses** au bilan de ce dimanche : écarts, pas, vélo, protéines",
+  "**Le bilan du 13 décembre** : ses décisions et son défi",
+  "**Les règles de ton cycle** : double progression, séries dures, marges d'erreur du corps, objectif −0,3 kg par semaine"
+ ],
+ "decisions": [
+  {
+   "texte": "Écarts du soir : le 24 et le 25 seulement",
+   "pourquoi": "Ton poids monte de 0,5 kg par semaine avec des midis à 100 % : ça se joue le soir, et tu as fait 2 ou 3 écarts cette semaine."
+  },
+  {
+   "texte": "5 séances de 60 à 75 min, 7 exercices, 4 à 5 séries sur les gros mouvements, dernière série d'isolation à l'échec puis dégressive",
+   "pourquoi": "Semaine 2 bouclée en 43 à 52 min, difficulté 4,8/10, et 11 exercices finis avec 2 reps ou plus en réserve."
+  },
+  {
+   "texte": "Les machines entrent : chest press inclinée, rowing T-bar, Squat Lunge, Master Gluteus, hip thrust machine",
+   "pourquoi": "La barre du hip thrust te faisait plus mal que l'exercice, et ta salle a les machines pour charger lourd sans gêne."
+  },
+  {
+   "texte": "Plus de jumping jacks ni de relevés de jambes suspendus : crunch à la poulie et bûcheron à la place",
+   "pourquoi": "Les relevés te font mal aux mains, et les jumping jacks ne servent à rien à l'échauffement d'une séance de force."
+  }
+ ],
+ "defi": "Difficulté 8/10 ou plus sur tes 5 séances, et 4 × 8 au développé couché à 50 kg",
+ "prochaine": [
+  {
+   "jour": "lun",
+   "date": "2026-12-21",
+   "titre": "Développé couché et chest press inclinée",
+   "heure": "19:30"
+  },
+  {
+   "jour": "mar",
+   "date": "2026-12-22",
+   "titre": "Front squat et presse à cuisses",
+   "heure": "19:30"
+  },
+  {
+   "jour": "mer",
+   "date": "2026-12-23",
+   "titre": "Tractions et rowing T-bar",
+   "heure": "19:30"
+  },
+  {
+   "jour": "sam",
+   "date": "2026-12-26",
+   "titre": "Soulevé de terre roumain et hip thrust machine",
+   "heure": "10:00"
+  },
+  {
+   "jour": "dim",
+   "date": "2026-12-27",
+   "titre": "Dips et pompes",
+   "heure": "10:00"
+  }
+ ],
+ "tempo": "https://durdos.github.io/Tempo/",
+ "sheet": {
+  "semaine": "2026-12-14",
+  "fait_le": "2026-12-20",
+  "reponses": {
+   "jours": "Lun 21, mar 22, mer 23 à 19:30, sam 26 et dim 27 à 10:00 (pas de salle le 24 et le 25)",
+   "foot": "Pas de foot",
+   "forme": "En forme, mais séances trop faciles",
+   "contraintes": "Noël : pas de séance le 24 et le 25, amis le week-end du 26-27",
+   "proteines": "Tous les jours",
+   "ecarts": "2 ou 3",
+   "pas": "Environ 10 000 en moyenne, rien jeudi et samedi, vélo 1 h par semaine pour aller à la salle"
+  },
+  "constat": "4 séances sur 4 et une bonus, mais trop faciles : difficulté 4,8/10 et fatigue 4,2/10 en moyenne (7,5 et 7,5 en S1), séances de 43 à 52 min, 11 exercices finis avec 2 reps ou plus en réserve. Force en hausse : développé couché 45 → 50, roumain 70 → 80, hip thrust 75 → 80, front squat stable à 50. Poids 85,3 kg, +0,5 kg par semaine sur 28 jours avec des midis à 100 % : ça vient des soirs (2 ou 3 écarts). Vidéo du roumain : barre au sol, genoux trop pliés. Sommeil : 3 nuits mesurées sur 7.",
+  "levier": "Tes soirs : écarts le 24 et le 25 seulement. Et des séances plus dures : échec réel sur l'isolation.",
+  "engagements": [
+   {
+    "texte": "Un seul écart du soir (la soirée de Noël mercredi)",
+    "tenu": false,
+    "detail": "2 ou 3 écarts"
+   },
+   {
+    "texte": "8 000 pas minimum chaque jour",
+    "tenu": false,
+    "detail": "environ 10 000 en moyenne, mais jeudi et samedi sans marche"
+   },
+   {
+    "texte": "Séries droites, 6 à 7 exercices, cardio le lundi seulement",
+    "tenu": true,
+    "detail": "respecté sur les 5 séances"
+   },
+   {
+    "texte": "Remesurer les épaules à jeun, 3 fois, garder la médiane",
+    "tenu": true,
+    "detail": "112 cm le 20 (le 120 du 13 était faux)"
+   },
+   {
+    "texte": "4 × 8 au développé couché à 45 kg",
+    "tenu": false,
+    "detail": "fait à 50 kg : 6, 6, 8, 8. Plus lourd, pas encore le 4 × 8"
+   }
+  ],
+  "chiffres": {
+   "seances": "4 sur 4 + 1 bonus",
+   "poids": "85,3 kg (+0,7)",
+   "tendance": "+0,5 kg par semaine",
+   "sommeil": "7 h 47 sur 3 nuits sur 7",
+   "series": "pecs 23 · épaules 16 · bras 12 · dos 10",
+   "force": "+9,6 % (S1 = calage)",
+   "midis": "4 sur 4, 53 g de protéines"
+  },
+  "lien": "https://durdos.github.io/bilans/semaines/2026-12-14-s02.html",
+  "decisions": [
+   "Écarts du soir : le 24 et le 25 seulement",
+   "5 séances de 60 à 75 min, 7 exercices, 4 à 5 séries sur les gros mouvements, dernière série d'isolation à l'échec puis dégressive",
+   "Les machines entrent : chest press inclinée, rowing T-bar, Squat Lunge, Master Gluteus, hip thrust machine",
+   "Plus de jumping jacks ni de relevés de jambes suspendus : crunch à la poulie et bûcheron à la place"
+  ],
+  "defi": "Difficulté 8/10 ou plus sur tes 5 séances, et 4 × 8 au développé couché à 50 kg"
+ }
+}
